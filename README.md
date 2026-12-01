@@ -79,7 +79,7 @@ Running `./verify.sh` (several minutes on one core) executes:
 2. `scripts/coloring_game_m2.py`: re-verifies all 60 $m = 2$ canonical SOS identities ($n = 3\dots 12$), strategies, and the 6 crossing certificates (`m2cert_n3_pc.json`–`m2cert_n8_pc.json`), matching committed data.
 3. `scripts/coloring_game_results.py`: rebuilds `data/coloring_game/results.json` from verified data and checks exact equality.
 4. `scripts/coloring_game_write_note.py --check`: verifies that [`docs/coloring_game_quantum_value_note.md`](docs/coloring_game_quantum_value_note.md) matches the committed JSON data byte-for-byte.
-5. `pytest` (when installed): runs algebra, mutation, block-criterion, trine-dumping, $m = 2$, consistency, and hygiene checks (run `PYTHONPATH=src python3 -m pytest -q tests/` to also re-run every parametrized certificate test inside `pytest`).
+5. `pytest` (when installed): runs algebra, mutation, block-criterion, trine-dumping, $m = 2$, consistency, and hygiene checks (run `uv run --extra test pytest tests/test_coloring_game.py -q` or `PYTHONPATH=src python3 -m pytest -q tests/` to also re-run every parametrized certificate test inside `pytest`).
 
 ---
 
