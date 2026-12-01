@@ -1,6 +1,6 @@
 # Tensor-Product and Commuting-Operator Quantum Values of the $K_n$ Colouring Game Below $p_{\mathrm{th}}$
 
-Self-contained exact-arithmetic strategies, rational NPA sum-of-squares certificates (levels `1+AB`, `2`, `2+AAB`, and $m = 2$), full audited note ([`docs/coloring_game_quantum_value_note.md`](docs/coloring_game_quantum_value_note.md)), and standalone exact Python verification scripts for the complete-graph colouring game of W. Bolduc and M. Jennings, *Quantum Coloring Games on Complete Graphs*, preprint [`arXiv:2611.19002v1`](https://arxiv.org/abs/2611.19002v1) (2026), open question of Section 5.1.
+Self-contained exact-arithmetic strategies, rational NPA sum-of-squares certificates (levels `1+AB`, `2`, `2+AAB`, and $m = 2$), preprint paper ([`paper/note.pdf`](paper/note.pdf), source [`paper/note.tex`](paper/note.tex)), full audited note ([`docs/coloring_game_quantum_value_note.md`](docs/coloring_game_quantum_value_note.md)), and standalone exact Python verification scripts for the complete-graph colouring game of W. Bolduc and M. Jennings, *Quantum Coloring Games on Complete Graphs*, preprint [`arXiv:2611.19002v1`](https://arxiv.org/abs/2611.19002v1) (2026), open question of Section 5.1.
 
 ---
 
@@ -92,6 +92,9 @@ Running `./verify.sh` (several minutes on one core) executes:
 ├── pyproject.toml
 ├── .gitignore
 ├── verify.sh                                        # One-command exact verifier (no solver required)
+├── paper/
+│   ├── note.pdf                                     # 13-page preprint note
+│   └── note.tex                                     # LaTeX source for the preprint note
 ├── docs/
 │   └── coloring_game_quantum_value_note.md          # Generated complete note (tables, methods, numerics)
 ├── src/qc_lab/
