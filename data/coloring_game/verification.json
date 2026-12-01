@@ -1,0 +1,330 @@
+{
+ "pairs": [
+  {
+   "n": 4,
+   "m": 3,
+   "fourier_strategy": {
+    "local_dimension": 3,
+    "field": "Q(zeta_12)",
+    "xi": "4",
+    "mu_off": "4/3"
+   },
+   "dump_strategy": {
+    "xi": 1,
+    "mu_off": 0
+   },
+   "classical": {
+    "grid_points": 79,
+    "deterministic_xi_mu_points": 33,
+    "mismatches": []
+   }
+  },
+  {
+   "n": 5,
+   "m": 3,
+   "fourier_strategy": {
+    "local_dimension": 3,
+    "field": "Q(zeta_15)",
+    "xi": "5",
+    "mu_off": "10/3"
+   },
+   "dump_strategy": {
+    "xi": 1,
+    "mu_off": 0
+   },
+   "classical": {
+    "grid_points": 79,
+    "deterministic_xi_mu_points": 59,
+    "mismatches": []
+   }
+  },
+  {
+   "n": 5,
+   "m": 4,
+   "fourier_strategy": {
+    "local_dimension": 4,
+    "field": "Q(zeta_20)",
+    "xi": "5",
+    "mu_off": "5/4"
+   },
+   "dump_strategy": {
+    "xi": 2,
+    "mu_off": 0
+   },
+   "classical": {
+    "grid_points": 66,
+    "deterministic_xi_mu_points": 66,
+    "mismatches": []
+   }
+  }
+ ],
+ "certificates": [
+  {
+   "n": 4,
+   "m": 3,
+   "p": "13/94",
+   "lam": "9056551/10000000",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 81 of 81",
+   "gram_rank": 81,
+   "file": "cert_n4_m3_p13_94_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "143/1000",
+   "lam": "8143/9000",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 54 of 81",
+   "gram_rank": 54,
+   "file": "cert_n4_m3_p143_1000_tight.json",
+   "kind": "tight"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "1/10",
+   "lam": "12100013/13000000",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 81 of 81",
+   "gram_rank": 81,
+   "file": "cert_n4_m3_p1_10_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "1/2",
+   "lam": "17/18",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 65 monomials; Gram PSD, rank 54 of 81",
+   "gram_rank": 54,
+   "file": "cert_n4_m3_p1_2_tight.json",
+   "kind": "tight"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "1/7",
+   "lam": "9047629/10000000",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 81 of 81",
+   "gram_rank": 81,
+   "file": "cert_n4_m3_p1_7_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "1/8",
+   "lam": "4567313/5000000",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 81 of 81",
+   "gram_rank": 81,
+   "file": "cert_n4_m3_p1_8_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "27/200",
+   "lam": "2267933/2500000",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 81 of 81",
+   "gram_rank": 81,
+   "file": "cert_n4_m3_p27_200_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "4/31",
+   "lam": "9107239/10000000",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 81 of 81",
+   "gram_rank": 81,
+   "file": "cert_n4_m3_p4_31_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "5/14",
+   "lam": "13/14",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 54 of 81",
+   "gram_rank": 54,
+   "file": "cert_n4_m3_p5_14_tight.json",
+   "kind": "tight"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "71/500",
+   "lam": "2261853/2500000",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 81 of 81",
+   "gram_rank": 81,
+   "file": "cert_n4_m3_p71_500_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "p": "7/50",
+   "lam": "9050879/10000000",
+   "level": "1+AB",
+   "size": 81,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 81 monomials; Gram PSD, rank 81 of 81",
+   "gram_rank": 81,
+   "file": "cert_n4_m3_p7_50_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 5,
+   "m": 3,
+   "p": "181/1000",
+   "lam": "1727/2000",
+   "level": "1+AB",
+   "size": 121,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 121 monomials; Gram PSD, rank 68 of 121",
+   "gram_rank": 68,
+   "file": "cert_n5_m3_p181_1000_tight.json",
+   "kind": "tight"
+  },
+  {
+   "n": 5,
+   "m": 3,
+   "p": "1/10",
+   "lam": "4603311/5000000",
+   "level": "1+AB",
+   "size": 121,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 121 monomials; Gram PSD, rank 121 of 121",
+   "gram_rank": 121,
+   "file": "cert_n5_m3_p1_10_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 5,
+   "m": 3,
+   "p": "5/29",
+   "lam": "8652339/10000000",
+   "level": "1+AB",
+   "size": 121,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 121 monomials; Gram PSD, rank 121 of 121",
+   "gram_rank": 121,
+   "file": "cert_n5_m3_p5_29_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 5,
+   "m": 3,
+   "p": "9/50",
+   "lam": "67448/78125",
+   "level": "1+AB",
+   "size": 121,
+   "orbit_parameters": 123,
+   "ok": true,
+   "message": "identity exact on 121 monomials; Gram PSD, rank 121 of 121",
+   "gram_rank": 121,
+   "file": "cert_n5_m3_p9_50_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 5,
+   "m": 4,
+   "p": "13/100",
+   "lam": "1513/1600",
+   "level": "1+AB",
+   "size": 256,
+   "orbit_parameters": 132,
+   "ok": true,
+   "message": "identity exact on 256 monomials; Gram PSD, rank 144 of 256",
+   "gram_rank": 144,
+   "file": "cert_n5_m4_p13_100_tight.json",
+   "kind": "tight"
+  },
+  {
+   "n": 5,
+   "m": 4,
+   "p": "1/20",
+   "lam": "2442471/2500000",
+   "level": "1+AB",
+   "size": 256,
+   "orbit_parameters": 132,
+   "ok": true,
+   "message": "identity exact on 256 monomials; Gram PSD, rank 256 of 256",
+   "gram_rank": 256,
+   "file": "cert_n5_m4_p1_20_strict.json",
+   "kind": "strict"
+  },
+  {
+   "n": 5,
+   "m": 4,
+   "p": "3/20",
+   "lam": "303/320",
+   "level": "1+AB",
+   "size": 256,
+   "orbit_parameters": 132,
+   "ok": true,
+   "message": "identity exact on 256 monomials; Gram PSD, rank 144 of 256",
+   "gram_rank": 144,
+   "file": "cert_n5_m4_p3_20_tight.json",
+   "kind": "tight"
+  },
+  {
+   "n": 5,
+   "m": 4,
+   "p": "5/53",
+   "lam": "9565731/10000000",
+   "level": "1+AB",
+   "size": 256,
+   "orbit_parameters": 132,
+   "ok": true,
+   "message": "identity exact on 256 monomials; Gram PSD, rank 256 of 256",
+   "gram_rank": 256,
+   "file": "cert_n5_m4_p5_53_strict.json",
+   "kind": "strict"
+  }
+ ],
+ "all_ok": true
+}

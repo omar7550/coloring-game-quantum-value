@@ -1,0 +1,429 @@
+{
+ "source": "arXiv:2611.19002v1",
+ "pairs": [
+  {
+   "n": 4,
+   "m": 3,
+   "p_th": "5/14",
+   "sync_line": "p + (1 - p)(1 - 1/9)",
+   "dump_line": "1 - p + p*1/4",
+   "dump_sync_crossing": "4/31",
+   "fourier_strategy": {
+    "local_dimension": 3,
+    "field": "Q(zeta_12)",
+    "xi": "4",
+    "mu_off": "4/3"
+   },
+   "dump_strategy": {
+    "xi": 1,
+    "mu_off": 0
+   },
+   "proved_interval": {
+    "from": "143/1000",
+    "to": "1",
+    "value": "p + (1 - p)(1 - 1/9)",
+    "certificate": "cert_n4_m3_p143_1000_tight.json",
+    "level": "1+AB",
+    "sets": "tensor-product and commuting-operator",
+    "argument": "Section 4.1 strategy attains the value; the tight certificate at p = from bounds the commuting-operator value there; both values are convex in p and equal 1 at p = 1, so they equal the synchronous line on [from, 1]."
+   },
+   "upper_bound_points": [
+    {
+     "p": "0",
+     "lam": "1",
+     "certificate": null,
+     "kind": "trivial (1 - W is a sum of squares of the losing products)"
+    },
+    {
+     "p": "1/10",
+     "lam": "12100013/13000000",
+     "certificate": "cert_n4_m3_p1_10_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "1/8",
+     "lam": "4567313/5000000",
+     "certificate": "cert_n4_m3_p1_8_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "4/31",
+     "lam": "9107239/10000000",
+     "certificate": "cert_n4_m3_p4_31_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "27/200",
+     "lam": "2267933/2500000",
+     "certificate": "cert_n4_m3_p27_200_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "13/94",
+     "lam": "9056551/10000000",
+     "certificate": "cert_n4_m3_p13_94_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "7/50",
+     "lam": "9050879/10000000",
+     "certificate": "cert_n4_m3_p7_50_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "71/500",
+     "lam": "2261853/2500000",
+     "certificate": "cert_n4_m3_p71_500_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "1/7",
+     "lam": "9047629/10000000",
+     "certificate": "cert_n4_m3_p1_7_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "143/1000",
+     "lam": "8143/9000",
+     "certificate": "cert_n4_m3_p143_1000_tight.json",
+     "kind": "tight",
+     "level": "1+AB"
+    },
+    {
+     "p": "5/14",
+     "lam": "13/14",
+     "certificate": "cert_n4_m3_p5_14_tight.json",
+     "kind": "tight",
+     "level": "1+AB"
+    },
+    {
+     "p": "1/2",
+     "lam": "17/18",
+     "certificate": "cert_n4_m3_p1_2_tight.json",
+     "kind": "tight",
+     "level": "1+AB"
+    }
+   ],
+   "certified_bound_segments": [
+    {
+     "from": "0",
+     "to": "1/10",
+     "upper_at_from": "1",
+     "upper_at_to": "12100013/13000000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "75013/13000000",
+     "max_gap_float": 0.005770230769230769
+    },
+    {
+     "from": "1/10",
+     "to": "1/8",
+     "upper_at_from": "12100013/13000000",
+     "upper_at_to": "4567313/5000000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "36063/5000000",
+     "max_gap_float": 0.0072126
+    },
+    {
+     "from": "1/8",
+     "to": "4/31",
+     "upper_at_from": "4567313/5000000",
+     "upper_at_to": "9107239/10000000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "2324409/310000000",
+     "max_gap_float": 0.007498093548387097
+    },
+    {
+     "from": "4/31",
+     "to": "27/200",
+     "upper_at_from": "9107239/10000000",
+     "upper_at_to": "2267933/2500000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "2324409/310000000",
+     "max_gap_float": 0.007498093548387097
+    },
+    {
+     "from": "27/200",
+     "to": "13/94",
+     "upper_at_from": "2267933/2500000",
+     "upper_at_to": "9056551/10000000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "73897/22500000",
+     "max_gap_float": 0.003284311111111111
+    },
+    {
+     "from": "13/94",
+     "to": "7/50",
+     "upper_at_from": "9056551/10000000",
+     "upper_at_to": "9050879/10000000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "657897/470000000",
+     "max_gap_float": 0.0013997808510638299
+    },
+    {
+     "from": "7/50",
+     "to": "71/500",
+     "upper_at_from": "9050879/10000000",
+     "upper_at_to": "2261853/2500000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "57911/90000000",
+     "max_gap_float": 0.0006434555555555556
+    },
+    {
+     "from": "71/500",
+     "to": "1/7",
+     "upper_at_from": "2261853/2500000",
+     "upper_at_to": "9047629/10000000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "559/7500000",
+     "max_gap_float": 7.453333333333333e-05
+    },
+    {
+     "from": "1/7",
+     "to": "143/1000",
+     "upper_at_from": "9047629/10000000",
+     "upper_at_to": "8143/9000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "209/210000000",
+     "max_gap_float": 9.952380952380953e-07
+    }
+   ],
+   "npa_scan_file": "npa_scan_n4_m3.json",
+   "seesaw_file": "seesaw_n4_m3.json",
+   "npa_low_p_line": {
+    "evidence": "numerical evidence only",
+    "points": [
+     "1/100",
+     "1/20",
+     "1/10"
+    ],
+    "slopes_float": [
+     0.6923078564171847,
+     0.6923078543873795,
+     0.6923078764944046
+    ],
+    "spread": 2.2107025099415978e-08,
+    "rational_with_denominator_at_most_200": "9/13",
+    "distance_to_it": 1.8418671232645067e-07
+   }
+  },
+  {
+   "n": 5,
+   "m": 3,
+   "p_th": "7/19",
+   "sync_line": "p + (1 - p)(1 - 1/6)",
+   "dump_line": "1 - p + p*1/5",
+   "dump_sync_crossing": "5/29",
+   "fourier_strategy": {
+    "local_dimension": 3,
+    "field": "Q(zeta_15)",
+    "xi": "5",
+    "mu_off": "10/3"
+   },
+   "dump_strategy": {
+    "xi": 1,
+    "mu_off": 0
+   },
+   "proved_interval": {
+    "from": "181/1000",
+    "to": "1",
+    "value": "p + (1 - p)(1 - 1/6)",
+    "certificate": "cert_n5_m3_p181_1000_tight.json",
+    "level": "1+AB",
+    "sets": "tensor-product and commuting-operator",
+    "argument": "Section 4.1 strategy attains the value; the tight certificate at p = from bounds the commuting-operator value there; both values are convex in p and equal 1 at p = 1, so they equal the synchronous line on [from, 1]."
+   },
+   "upper_bound_points": [
+    {
+     "p": "0",
+     "lam": "1",
+     "certificate": null,
+     "kind": "trivial (1 - W is a sum of squares of the losing products)"
+    },
+    {
+     "p": "1/10",
+     "lam": "4603311/5000000",
+     "certificate": "cert_n5_m3_p1_10_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "5/29",
+     "lam": "8652339/10000000",
+     "certificate": "cert_n5_m3_p5_29_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "9/50",
+     "lam": "67448/78125",
+     "certificate": "cert_n5_m3_p9_50_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "181/1000",
+     "lam": "1727/2000",
+     "certificate": "cert_n5_m3_p181_1000_tight.json",
+     "kind": "tight",
+     "level": "1+AB"
+    }
+   ],
+   "certified_bound_segments": [
+    {
+     "from": "0",
+     "to": "1/10",
+     "upper_at_from": "1",
+     "upper_at_to": "4603311/5000000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "3311/5000000",
+     "max_gap_float": 0.0006622
+    },
+    {
+     "from": "1/10",
+     "to": "5/29",
+     "upper_at_from": "4603311/5000000",
+     "upper_at_to": "8652339/10000000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "917831/290000000",
+     "max_gap_float": 0.0031649344827586207
+    },
+    {
+     "from": "5/29",
+     "to": "9/50",
+     "upper_at_from": "8652339/10000000",
+     "upper_at_to": "67448/78125",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "917831/290000000",
+     "max_gap_float": 0.0031649344827586207
+    },
+    {
+     "from": "9/50",
+     "to": "181/1000",
+     "upper_at_from": "67448/78125",
+     "upper_at_to": "1727/2000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "1/937500",
+     "max_gap_float": 1.0666666666666667e-06
+    }
+   ],
+   "npa_scan_file": "npa_scan_n5_m3.json",
+   "seesaw_file": null,
+   "npa_low_p_line": {
+    "evidence": "numerical evidence only",
+    "points": [
+     "1/100",
+     "1/10"
+    ],
+    "slopes_float": [
+     0.7933930732669459,
+     0.7933889288752582
+    ],
+    "spread": 4.144391687610494e-06,
+    "rational_with_denominator_at_most_200": "96/121",
+    "distance_to_it": 4.6435148797208115e-06
+   }
+  },
+  {
+   "n": 5,
+   "m": 4,
+   "p_th": "3/11",
+   "sync_line": "p + (1 - p)(1 - 1/16)",
+   "dump_line": "1 - p + p*2/5",
+   "dump_sync_crossing": "5/53",
+   "fourier_strategy": {
+    "local_dimension": 4,
+    "field": "Q(zeta_20)",
+    "xi": "5",
+    "mu_off": "5/4"
+   },
+   "dump_strategy": {
+    "xi": 2,
+    "mu_off": 0
+   },
+   "proved_interval": {
+    "from": "13/100",
+    "to": "1",
+    "value": "p + (1 - p)(1 - 1/16)",
+    "certificate": "cert_n5_m4_p13_100_tight.json",
+    "level": "1+AB",
+    "sets": "tensor-product and commuting-operator",
+    "argument": "Section 4.1 strategy attains the value; the tight certificate at p = from bounds the commuting-operator value there; both values are convex in p and equal 1 at p = 1, so they equal the synchronous line on [from, 1]."
+   },
+   "upper_bound_points": [
+    {
+     "p": "0",
+     "lam": "1",
+     "certificate": null,
+     "kind": "trivial (1 - W is a sum of squares of the losing products)"
+    },
+    {
+     "p": "1/20",
+     "lam": "2442471/2500000",
+     "certificate": "cert_n5_m4_p1_20_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "5/53",
+     "lam": "9565731/10000000",
+     "certificate": "cert_n5_m4_p5_53_strict.json",
+     "kind": "strict",
+     "level": "1+AB"
+    },
+    {
+     "p": "13/100",
+     "lam": "1513/1600",
+     "certificate": "cert_n5_m4_p13_100_tight.json",
+     "kind": "tight",
+     "level": "1+AB"
+    },
+    {
+     "p": "3/20",
+     "lam": "303/320",
+     "certificate": "cert_n5_m4_p3_20_tight.json",
+     "kind": "tight",
+     "level": "1+AB"
+    }
+   ],
+   "certified_bound_segments": [
+    {
+     "from": "0",
+     "to": "1/20",
+     "upper_at_from": "1",
+     "upper_at_to": "2442471/2500000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "17471/2500000",
+     "max_gap_float": 0.0069884
+    },
+    {
+     "from": "1/20",
+     "to": "5/53",
+     "upper_at_from": "2442471/2500000",
+     "upper_at_to": "9565731/10000000",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "6983743/530000000",
+     "max_gap_float": 0.01317687358490566
+    },
+    {
+     "from": "5/53",
+     "to": "13/100",
+     "upper_at_from": "9565731/10000000",
+     "upper_at_to": "1513/1600",
+     "lower": "max(sync line, dump line)",
+     "max_gap": "6983743/530000000",
+     "max_gap_float": 0.01317687358490566
+    }
+   ],
+   "npa_scan_file": "npa_scan_n5_m4.json",
+   "seesaw_file": null
+  }
+ ]
+}
